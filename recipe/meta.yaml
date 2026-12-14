@@ -3,7 +3,7 @@
 
 package:
   name: r-aplot
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 2fc403f58ac208c8992cec58ecccdc7071401569e8a08494dcf497a9045935a7
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
